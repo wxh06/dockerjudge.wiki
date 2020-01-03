@@ -1,3 +1,1 @@
-```sh
-pip install dockerjudge
-```
+
